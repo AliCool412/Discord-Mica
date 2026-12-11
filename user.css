@@ -161,7 +161,9 @@ body{
 
 @media (prefers-color-scheme: light) {
 [class^="page"],
-[class^="itemCard"]{
+[class^="itemCard"],
+[class*="tabActive"],
+[class*="tabActive"]:hover{
     border: 1px solid #00000022 !important;
 }
 
