@@ -167,17 +167,16 @@ body{
     border: 1px solid #00000022 !important;
 }
 
-[class^="wrapper"]:has(> input),
+[class^="wrapper"]:not([class*="selectField"]):has(> input),
 [class^="channelTextArea"],
 [class^="searchBar"]:has([role="combobox"]),
-[data-mana-component="select-input-field"],
-[data-mana-component="select-input-field"] *,
 [class^="stackedBars"],
-[class^="actionBar"]{
+[class^="actionBar"]:not([class*="section"]){
     border-radius: 32px !important;
     background: #EEEEEE !important;
     border: 1px solid #00000022 !important;
 }
+  
 [class^="prompt"],
 [class^="channelRow"],
 [id^="message-accessories"] > *:not(:has([class^="wrapperAudio"]), [class^="visualMediaItemContainer"], [class^="stickerContainer"], [class^="reactions"], [class*="image"] *, [class*="image"], [class^="inlineMediaEmbed"]){
