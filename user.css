@@ -56,10 +56,10 @@
 [id^="gif-picker-tab-panel"],
 [class^="inspector"],
 [class^="questCardContextMenuTrigger"],
+[class^="tabBar"],
 body{
   background: transparent !important;
   background-color: transparent !important;
-  --background-base-lower: transparent !important;
 }
 [class^="page"]:not([class^="pageBody"]),
 [class^="itemCard"]{
@@ -98,7 +98,9 @@ body{
     background-color: transparent !important;
 }
 [class^="itemCard"]:hover,
-[class^="wrapperAudio"]{
+[class^="wrapperAudio"],
+[class*="tabActive"],
+[class*="tabActive"]:hover{
     background-color: #FFFFFF11 !important;
 }
 [class^=scrollerInner] > [class^="container"],
