@@ -63,7 +63,7 @@ body{
 }
 [class^="page"]:not([class^="pageBody"]),
 [class^="itemCard"]{
-    background: #FFFFFF11 !important;
+    background: #3A3A3A4C  !important;
     border-radius: 8px !important;
     height: calc(100% - 8px) !important;
     width: calc(100% - 8px) !important;
@@ -101,7 +101,7 @@ body{
 [class^="wrapperAudio"],
 [class*="tabActive"],
 [class*="tabActive"]:hover{
-    background-color: #FFFFFF11 !important;
+    background-color: #3A3A3A4C  !important;
 }
 [class^=scrollerInner] > [class^="container"],
 [class^=scrollerInner] > [class^="divider"]{
@@ -144,7 +144,7 @@ body{
 [class^="fileWrapper"],
 [id^="message-accessories"] > *:not(:has([class^="wrapperAudio"]), [class^="visualMediaItemContainer"], [class^="stickerContainer"], [class^="reactions"], [class*="image"] *, [class*="image"], [class^="inlineMediaEmbed"]){
     border-radius: 8px !important;
-    background: #FFFFFF11 !important;
+    background: #3A3A3A4C  !important;
 }
 [class^="newMessagesBar"]{
     border-radius: 8px !important;
